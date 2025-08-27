@@ -1,0 +1,1 @@
+{"user":[{"name":"test00","email":"test00@jpmorgan.com","office":"London - Aldermanbury","workPhone":"1234500000","jobTitle":"test","department":"Front Office","manager":"test","userType":"General","permissionType":"General","country":"UK"}],"approverId":55594,"permissions":[],"products":["Equities","FX"]}

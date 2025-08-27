@@ -1,0 +1,7 @@
+<suite name="User Management Suite">
+    <test name="Get Users">
+        <classes>
+            <class name="Scenarios.UserManagementTest"/>
+        </classes>
+    </test>
+</suite>
