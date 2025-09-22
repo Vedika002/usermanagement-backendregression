@@ -806,7 +806,7 @@ public class UserManagementTest extends BaseClass implements ITest {
     @Test(priority =0,dataProvider = "postUnlockUser",description ="Unlock user",enabled=true)
     @Description("Unlock user")
     public void postUnlockUser(String testcaseName,Map<String, String> map ) throws IOException, JSONException {
-        log.info("------STARTING TEST CASE-------");
+        log.info("------STARTING TEST CASE--------");
         Response response = null;
         log.info("Test Case Name: " + testcaseName);
         API_URL=map.get("API_URL");
