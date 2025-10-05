@@ -1,1 +1,1 @@
-["BaseMetals","Bond Indices","Bonds","Commodities","Credit","Cryptocurrencies","Energy","Equities","FX","Funds","IR","Management Reports","Precious Metals","XVA"]
+["BaseMetals","Bond Indices","Bonds","Commodities","Credit","Cryptocurrencies","Energy","Equities","FX","Funds","IR","Management Reports","Precious Metals","Property","Valuations","XVA"]

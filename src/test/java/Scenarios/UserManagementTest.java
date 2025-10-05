@@ -104,7 +104,7 @@ public class UserManagementTest extends BaseClass implements ITest {
         Assert.assertTrue(response.getStatusCode()==200);
 
         String normalizedPath = ExpectedResponse.replace("\\", "/");
-        String expectedResponseContent = new String(Files.readAllBytes(Paths.get(normalizedPath)));;
+        String expectedResponseContent = new String(Files.readAllBytes(Paths.get(normalizedPath)),StandardCharsets.UTF_8);;
         actualFilePath = new File("src/test/resources/TestData/getUserManagementData", API_Name + "_Actual.txt")
                 .getPath();
         if(Parameter.equalsIgnoreCase("No"))
@@ -118,7 +118,6 @@ public class UserManagementTest extends BaseClass implements ITest {
 
         responseTime= String.valueOf(response.getTimeIn(TimeUnit.MILLISECONDS));
         log.info("Response Time: " + responseTime + " ms");
-
         compareBaselineAndActualResponse(body,expectedResponseContent);
         log.info("-----END OF TEST CASE------");
     }
@@ -165,7 +164,6 @@ public class UserManagementTest extends BaseClass implements ITest {
 
         responseTime= String.valueOf(response.getTimeIn(TimeUnit.MILLISECONDS));
         log.info("Response Time: " + responseTime + " ms");
-
         compareBaselineAndActualResponse(body,expectedResponseContent);
         log.info("-----END OF TEST CASE------");
     }
@@ -211,6 +209,7 @@ public class UserManagementTest extends BaseClass implements ITest {
         }
         responseTime= String.valueOf(response.getTimeIn(TimeUnit.MILLISECONDS));
         log.info("Response Time: " + responseTime + " ms");
+
         compareBaselineAndActualResponse(body,expectedResponseContent);
         log.info("----END OF TEST CASE-----");
     }
@@ -342,7 +341,6 @@ public class UserManagementTest extends BaseClass implements ITest {
         }
         responseTime= String.valueOf(response.getTimeIn(TimeUnit.MILLISECONDS));
         log.info("Response Time: " + responseTime + " ms");
-
         compareBaselineAndActualResponse(body,expectedResponseContent);
     }
     @DataProvider(name="getPermissions")

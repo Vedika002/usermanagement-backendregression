@@ -1,1 +1,1 @@
-["Credit","FX","IR","Management Reports","XVA"]
+["Credit","FX","IR","Management Reports"]
